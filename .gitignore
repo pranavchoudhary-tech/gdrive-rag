@@ -1,0 +1,11 @@
+.venv/
+.env
+data/
+credentials/
+*service_account*.json
+*client_secret*.json
+token.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
