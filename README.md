@@ -8,7 +8,7 @@ Built for the **Highwatch AI — AI Platform Engineer Trial Assignment (Week 2)*
 
 [![Google Drive RAG demo preview](docs/demo-preview.gif)](https://github.com/pranavchoudhary-tech/gdrive-rag/blob/main/docs/demo.mp4)
 
-- **Watch full demo (`02:54`, captioned, 1280×720, 1.2 MB):** [View `docs/demo.mp4` on GitHub](https://github.com/pranavchoudhary-tech/gdrive-rag/blob/main/docs/demo.mp4) · [Direct MP4 download (`v1.0.0` release)](https://github.com/pranavchoudhary-tech/gdrive-rag/releases/download/v1.0.0/demo.mp4)
+- **Watch full demo (`04:05`, captioned, 1280×720, 1.4 MB):** [View `docs/demo.mp4` on GitHub](https://github.com/pranavchoudhary-tech/gdrive-rag/blob/main/docs/demo.mp4) · [Direct MP4 download (`v1.0.0` release)](https://github.com/pranavchoudhary-tech/gdrive-rag/releases/download/v1.0.0/demo.mp4)
 - **What's shown:** walkthrough intro & layout → Swagger `/docs` → initial `/sync-drive` (`10` indexed, `6` skipped, `1` flagged) → live Q&A on refund policy, DOCX/PDF tables, buried handbook fact, prompt injection, `Restricted/` filtering, and LRU cache hit (`0.1 ms`) → edit/rename/delete incremental sync → results & honest notes. *(Silent with on-screen captions, recorded live against `uvicorn` + local Ollama using `local_mirror` mode.)*
 
 | Live API Q&A | FastAPI Swagger UI (`/docs`) |
